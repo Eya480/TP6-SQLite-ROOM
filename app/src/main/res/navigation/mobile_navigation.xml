@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.iset.tp5.ui.home.HomeFragment"
+        android:label="@string/menu_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/nav_ajout_etudiant"
+        android:name="com.iset.tp5.ui.ajout.AjoutEtudiantFragment"
+        android:label="@string/menu_ajout"
+        tools:layout="@layout/fragment_ajout_etudiant">
+
+        <action
+            android:id="@+id/action_ajout_to_liste"
+            app:destination="@id/nav_liste_etudiants" />
+    </fragment>
+
+    <!-- ✅ Fragment liste + action vers détail -->
+    <fragment
+        android:id="@+id/nav_liste_etudiants"
+        android:name="com.iset.tp5.ui.liste.ListeEtudiantsFragment"
+        android:label="@string/menu_liste"
+        tools:layout="@layout/fragment_liste_etudiants">
+
+        <!-- ⚠️ L’ACTION DOIT ÊTRE ICI -->
+        <action
+            android:id="@+id/action_liste_to_detail"
+            app:destination="@id/nav_detail_etudiant" />
+    </fragment>
+
+    <!-- 👤 Fragment détail -->
+    <fragment
+        android:id="@+id/nav_detail_etudiant"
+        android:name="com.iset.tp5.ui.detail.DetailEtudiantFragment"
+        android:label="Détail étudiant"
+        tools:layout="@layout/fragment_detail_etudiant" />
+</navigation>

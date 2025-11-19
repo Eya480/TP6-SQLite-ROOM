@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="?attr/colorControlHighlight">
+
+    <item>
+        <shape android:shape="rectangle">
+            <!-- Couleur de fond de l'élément -->
+            <solid android:color="#FFFFFFFF" />
+
+            <!-- Coins arrondis -->
+            <corners android:radius="12dp" />
+
+            <!-- Légère bordure grise -->
+            <stroke
+                android:width="1dp"
+                android:color="#E0E0E0" />
+
+            <!-- Légère ombre interne -->
+            <padding
+                android:left="4dp"
+                android:top="4dp"
+                android:right="4dp"
+                android:bottom="4dp" />
+        </shape>
+    </item>
+</ripple>
